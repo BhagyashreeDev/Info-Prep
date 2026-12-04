@@ -2,7 +2,7 @@ import java.util.HashMap;
 
 public class SubArraySumEqualsK {
     public static void main(String[] args) {
-        int[] arr = new int[] {1, 2, 3, -3, 4, 1};
+        int[] arr = new int[] {1, 2, 3, -3, 4, 1}; //[0,1,0,3,12]  //[0, -5, 2]
         int k = 3;
 
         int count = subArraySumEqualsK(arr, k);
