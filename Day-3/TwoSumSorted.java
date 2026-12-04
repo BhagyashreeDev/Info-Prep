@@ -26,8 +26,11 @@ public class TwoSumSorted {
         // }
         // return new int[] {-1, -1};
 
-        // Optimal - Two Pointers (Opposite Ends) -> O(n) time : O(1) space
-        // Because arr is sorted: sum > target => right-- (shrink sum); sum < target => left++ (grow sum).
+        // Why NOT HashMap here (unlike unsorted Two Sum)?
+        //   - For unsorted arrays, Two Pointers fails (moving left/right doesn't predictably grow/shrink sum),
+        //     and sorting would scramble original indices, so we use HashMap<value, index> in O(n) space.
+        //   - Here the array IS already sorted AND O(1) extra space is required, so Two Pointers works in O(n) time : O(1) space.
+        //   - Rule: arr is sorted => sum > target -> right-- (shrink sum); sum < target -> left++ (grow sum).
         int left = 0;
         int right = n-1;
         while(left < right) {
