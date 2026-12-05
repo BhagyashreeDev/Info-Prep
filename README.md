@@ -16,3 +16,5 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
   - [MoveZerosToEnd.java](Day-3/MoveZerosToEnd.java) — Move Zeroes (LeetCode #283)
   - [TwoSumSorted.java](Day-3/TwoSumSorted.java) — Two Sum II: Input Array Is Sorted (LeetCode #167)
   - [ContainerWithMostWater.java](Day-3/ContainerWithMostWater.java) — Container With Most Water (LeetCode #11)
+- **Day 4 — Sliding Window**
+  - [MaximumSumSubarrayOfSizeK.java](Day-4/MaximumSumSubarrayOfSizeK.java) — Max Sum Subarray of Size K (GFG / Fixed Sliding Window)
