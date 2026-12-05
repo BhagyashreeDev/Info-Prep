@@ -18,3 +18,4 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
   - [ContainerWithMostWater.java](Day-3/ContainerWithMostWater.java) — Container With Most Water (LeetCode #11)
 - **Day 4 — Sliding Window**
   - [MaximumSumSubarrayOfSizeK.java](Day-4/MaximumSumSubarrayOfSizeK.java) — Max Sum Subarray of Size K (GFG / Fixed Sliding Window)
+  - [LengthOfLongestSubstringWithoutRepeatingCharacter.java](Day-4/LengthOfLongestSubstringWithoutRepeatingCharacter.java) — Longest Substring Without Repeating Characters (LeetCode #3)
