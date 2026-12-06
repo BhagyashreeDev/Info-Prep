@@ -20,3 +20,5 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
   - [MaximumSumSubarrayOfSizeK.java](Day-4/MaximumSumSubarrayOfSizeK.java) — Max Sum Subarray of Size K (GFG / Fixed Sliding Window)
   - [LengthOfLongestSubstringWithoutRepeatingCharacter.java](Day-4/LengthOfLongestSubstringWithoutRepeatingCharacter.java) — Longest Substring Without Repeating Characters (LeetCode #3)
   - [MaxConsecutiveOnesLength.java](Day-4/MaxConsecutiveOnesLength.java) — Max Consecutive Ones III (LeetCode #1004)
+- **Day 5 — Strings & Custom Sorting**
+  - [Anagram.java](Day-5/Anagram.java) — Valid Anagram (LeetCode #242)
