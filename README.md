@@ -22,3 +22,4 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
   - [MaxConsecutiveOnesLength.java](Day-4/MaxConsecutiveOnesLength.java) — Max Consecutive Ones III (LeetCode #1004)
 - **Day 5 — Strings & Custom Sorting**
   - [Anagram.java](Day-5/Anagram.java) — Valid Anagram (LeetCode #242)
+  - [GroupingAnagrams.java](Day-5/GroupingAnagrams.java) — Group Anagrams (LeetCode #49)
