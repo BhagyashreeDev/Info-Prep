@@ -23,3 +23,4 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
 - **Day 5 — Strings & Custom Sorting**
   - [Anagram.java](Day-5/Anagram.java) — Valid Anagram (LeetCode #242)
   - [GroupingAnagrams.java](Day-5/GroupingAnagrams.java) — Group Anagrams (LeetCode #49)
+  - [LargestNumber.java](Day-5/LargestNumber.java) — Largest Number / Custom Comparator (LeetCode #179)
