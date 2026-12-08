@@ -24,3 +24,6 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
   - [Anagram.java](Day-5/Anagram.java) — Valid Anagram (LeetCode #242)
   - [GroupingAnagrams.java](Day-5/GroupingAnagrams.java) — Group Anagrams (LeetCode #49)
   - [LargestNumber.java](Day-5/LargestNumber.java) — Largest Number / Custom Comparator (LeetCode #179)
+- **Day 6 — Basic Math, Modulo & XOR**
+  - [SingleNumber.java](Day-6/SingleNumber.java) — Single Number / Bitwise XOR (LeetCode #136)
+  - [CountPrimes.java](Day-6/CountPrimes.java) — Count Primes / Sieve of Eratosthenes (LeetCode #204)
