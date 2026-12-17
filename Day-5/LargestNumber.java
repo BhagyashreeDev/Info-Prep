@@ -32,6 +32,8 @@ public class LargestNumber {
         // Example: "3" + "30" = "330" > "303" = "30" + "3" -> "3" comes before "30".
         Arrays.sort(strs, (a, b) -> (b + a).compareTo(a + b));
 
+        System.out.println(Arrays.toString(strs));
+
         // Step 3: Edge case — if the largest piece is "0", all pieces are "0" (e.g., [0, 0] -> "0")
         if (strs[0].equals("0")) {
             return "0";

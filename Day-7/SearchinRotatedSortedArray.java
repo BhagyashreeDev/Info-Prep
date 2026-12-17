@@ -13,6 +13,16 @@
 
     public static int search(int[] arr, int target) {
       int n = arr.length;
+
+
+      //Brute-Force -> O(n) : O(1)
+      // for (int i = 0; i < arr.length; i++) {
+      //       if (arr[i] == target) return i;
+      //   }
+      //   return -1;
+
+
+      //Binary Search -> O(log n) : O(1)
       int low = 0;
       int high = n-1;
 

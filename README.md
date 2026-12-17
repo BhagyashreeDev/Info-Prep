@@ -27,3 +27,14 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
 - **Day 6 — Basic Math, Modulo & XOR**
   - [SingleNumber.java](Day-6/SingleNumber.java) — Single Number / Bitwise XOR (LeetCode #136)
   - [CountPrimes.java](Day-6/CountPrimes.java) — Count Primes / Sieve of Eratosthenes (LeetCode #204)
+- **Day 7 — Binary Search Basics**
+  - [BinarySearch.java](Day-7/BinarySearch.java) — Binary Search (LeetCode #704)
+  - [FirstandLastPositioninSortedArray.java](Day-7/FirstandLastPositioninSortedArray.java) — Find First and Last Position in Sorted Array (LeetCode #34)
+  - [SearchinRotatedSortedArray.java](Day-7/SearchinRotatedSortedArray.java) — Search in Rotated Sorted Array (LeetCode #33)
+- **Day 8 — Binary Search on Answer**
+  - [CapacityToShipPackagesWithinDDays.java](Day-8/CapacityToShipPackagesWithinDDays.java) — Capacity To Ship Packages Within D Days (LeetCode #1011)
+  - [MagneticForce.java](Day-8/MagneticForce.java) — Magnetic Force Between Two Balls / Aggressive Cows (LeetCode #1552)
+- **Day 9 — Greedy + Sorting**
+  - [AssignCookies.java](Day-9/AssignCookies.java) — Assign Cookies (LeetCode #455)
+  - [GymExercise.java](Day-9/GymExercise.java) — Gym Exercise (Infosys-asked)
+  - [RPGMonster.java](Day-9/RPGMonster.java) — RPG Monsters (Infosys-asked)
