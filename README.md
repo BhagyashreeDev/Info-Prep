@@ -38,3 +38,6 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
   - [AssignCookies.java](Day-9/AssignCookies.java) — Assign Cookies (LeetCode #455)
   - [GymExercise.java](Day-9/GymExercise.java) — Gym Exercise (Infosys-asked)
   - [RPGMonster.java](Day-9/RPGMonster.java) — RPG Monsters (Infosys-asked)
+- **Day 10 — Greedy Intervals**
+  - [MergeIntervals.java](Day-10/MergeIntervals.java) — Merge Intervals (LeetCode #56)
+  - [NonOverlappingIntervals.java](Day-10/NonOverlappingIntervals.java) — Non-overlapping Intervals (LeetCode #435)
