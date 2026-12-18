@@ -43,3 +43,5 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
   - [NonOverlappingIntervals.java](Day-10/NonOverlappingIntervals.java) — Non-overlapping Intervals (LeetCode #435)
   - [CanAttendMeeting.java](Day-10/CanAttendMeeting.java) — Can Attend All Meetings / Meeting Rooms I (GFG)
   - [MinimumPlatformsRequired.java](Day-10/MinimumPlatformsRequired.java) — Minimum Platforms / Meeting Rooms II (GFG / Infosys-asked)
+- **Day 11 — PriorityQueues & Stacks**
+  - [KthLargestElement.java](Day-11/KthLargestElement.java) — Kth Largest Element in an Array (LeetCode #215)
