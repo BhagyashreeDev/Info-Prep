@@ -41,3 +41,5 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
 - **Day 10 — Greedy Intervals**
   - [MergeIntervals.java](Day-10/MergeIntervals.java) — Merge Intervals (LeetCode #56)
   - [NonOverlappingIntervals.java](Day-10/NonOverlappingIntervals.java) — Non-overlapping Intervals (LeetCode #435)
+  - [CanAttendMeeting.java](Day-10/CanAttendMeeting.java) — Can Attend All Meetings / Meeting Rooms I (GFG)
+  - [MinimumPlatformsRequired.java](Day-10/MinimumPlatformsRequired.java) — Minimum Platforms / Meeting Rooms II (GFG / Infosys-asked)
