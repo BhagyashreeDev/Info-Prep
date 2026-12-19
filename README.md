@@ -38,6 +38,7 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
   - [AssignCookies.java](Day-9/AssignCookies.java) — Assign Cookies (LeetCode #455)
   - [GymExercise.java](Day-9/GymExercise.java) — Gym Exercise (Infosys-asked)
   - [RPGMonster.java](Day-9/RPGMonster.java) — RPG Monsters (Infosys-asked)
+  - [InfosysChamberResonance.java](Day-9/InfosysChamberResonance.java) — Chamber Resonance Crystals (Infosys Dec 2026)
 - **Day 10 — Greedy Intervals**
   - [MergeIntervals.java](Day-10/MergeIntervals.java) — Merge Intervals (LeetCode #56)
   - [NonOverlappingIntervals.java](Day-10/NonOverlappingIntervals.java) — Non-overlapping Intervals (LeetCode #435)
@@ -46,3 +47,5 @@ Daily DSA practice in Java for the **Infosys DSE** coding assessment.
 - **Day 11 — PriorityQueues & Stacks**
   - [KthLargestElement.java](Day-11/KthLargestElement.java) — Kth Largest Element in an Array (LeetCode #215)
   - [DailyTemperatures.java](Day-11/DailyTemperatures.java) — Daily Temperatures / Monotonic Stack (LeetCode #739)
+- **Day 12 — Infosys Dec 2026 Patterns**
+  - [InfoMaxCardsSum.java](Day-12/InfoMaxCardsSum.java) — Maximum Sum of Cards From Both Ends (Infosys Dec 2026)
